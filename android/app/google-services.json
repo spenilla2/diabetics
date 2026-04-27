@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "914750298267",
+    "project_id": "diabetes-app-c0d01",
+    "storage_bucket": "diabetes-app-c0d01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914750298267:android:2ffc988a85364afb8a4e3e",
+        "android_client_info": {
+          "package_name": "com.example.diabetes_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "914750298267-mb0lmai0nrg12su2t4fcuv4mkg4ea19u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlwSnhLqcfx4MPqPqhcD7JT2LeKMy2GFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "914750298267-mb0lmai0nrg12su2t4fcuv4mkg4ea19u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
